@@ -1,0 +1,47 @@
+export const metadata = {
+  title: "Sistema Pacchi (No-Show)",
+  description: "Come gestire i clienti che non si presentano agli appuntamenti",
+};
+
+# Sistema Pacchi (No-Show)
+
+Il sistema pacchi ti aiuta a gestire i clienti che non si presentano agli appuntamenti.
+
+## Cos'e un pacco?
+
+Un "pacco" (no-show) e quando un cliente non si presenta all'appuntamento prenotato senza preavviso.
+
+## Segnalare un pacco
+
+1. Vai alla prenotazione del cliente (stato **Confermata** o **Completata**)
+2. Tocca **Segna pacco**
+3. Vedrai quanti pacchi ha accumulato il cliente presso il tuo negozio
+4. Conferma
+
+Il cliente ricevera una notifica.
+
+## Blocco automatico
+
+Quando un cliente raggiunge la **soglia pacchi** (configurabile nelle impostazioni, predefinita a 3):
+
+- Viene **bloccato automaticamente**
+- Le sue **prenotazioni future vengono cancellate**
+- Riceve una **notifica** del blocco
+- **Non puo** piu prenotare presso il tuo negozio
+
+## Blocco manuale
+
+Puoi bloccare un cliente in qualsiasi momento dalla sezione **Utenti Registrati**, indipendentemente dal numero di pacchi.
+
+## Sbloccare un cliente
+
+Per sbloccare un cliente:
+
+1. Vai su **Utenti Registrati**
+2. Tocca **Sblocca** accanto al cliente
+3. Il conteggio pacchi viene azzerato
+4. Il cliente puo tornare a prenotare
+
+## Configurare la soglia
+
+Vai su **Gestione Negozio > Impostazioni** per modificare il numero di pacchi dopo il quale scatta il blocco automatico.
